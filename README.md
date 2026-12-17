@@ -1,5 +1,5 @@
 # Foton-Optik
-A Visual Novel about love and physics' reaping for it subject's sowing // 4 Haven Game Jam!
+A Visual Novel about love and physics' reaping for it subject's sowing // 4 Haven Game Jam! // Itch.io link: https://nasvyni.itch.io/fotonoptik
 
 -------------------
 
